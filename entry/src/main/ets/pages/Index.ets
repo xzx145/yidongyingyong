@@ -77,19 +77,6 @@ struct Index {
   }
 
   @Builder
-  metricChip(label: string, value: string, unit: string, color: string) {
-    Column({ space: 2 }) {
-      Text(value + unit).fontSize(20).fontWeight(FontWeight.Bold).fontColor(color)
-      Text(label).fontSize(11).fontColor('#8A94A6')
-    }
-    .layoutWeight(1)
-    .padding({ top: 10, bottom: 10 })
-    .borderRadius(12)
-    .backgroundColor('#FFFFFF')
-    .alignItems(HorizontalAlign.Center)
-  }
-
-  @Builder
   deviceCard(d: Device) {
     Column({ space: 6 }) {
       Row() {
@@ -196,10 +183,25 @@ struct Index {
         .width('100%')
 
         Row({ space: 8 }) {
-          this.metricChip('温度', this.env.temperature.toFixed(1), '℃',
-            this.env.temperature > 28 ? '#EF4444' : '#2563EB')
-          this.metricChip('湿度', this.env.humidity.toFixed(0), '%', '#0EA5E9')
-          this.metricChip('CO₂', this.env.co2.toFixed(0), '', this.env.co2 > 1200 ? '#F59E0B' : '#10B981')
+          Column({ space: 2 }) {
+            Text(this.env.temperature.toFixed(1) + '℃').fontSize(20).fontWeight(FontWeight.Bold)
+              .fontColor(this.env.temperature > 28 ? '#EF4444' : '#2563EB')
+            Text('温度').fontSize(11).fontColor('#8A94A6')
+          }.layoutWeight(1).padding({ top: 10, bottom: 10 }).borderRadius(12)
+          .backgroundColor('#FFFFFF').alignItems(HorizontalAlign.Center)
+
+          Column({ space: 2 }) {
+            Text(this.env.humidity.toFixed(0) + '%').fontSize(20).fontWeight(FontWeight.Bold).fontColor('#0EA5E9')
+            Text('湿度').fontSize(11).fontColor('#8A94A6')
+          }.layoutWeight(1).padding({ top: 10, bottom: 10 }).borderRadius(12)
+          .backgroundColor('#FFFFFF').alignItems(HorizontalAlign.Center)
+
+          Column({ space: 2 }) {
+            Text(this.env.co2.toFixed(0)).fontSize(20).fontWeight(FontWeight.Bold)
+              .fontColor(this.env.co2 > 1200 ? '#F59E0B' : '#10B981')
+            Text('CO₂').fontSize(11).fontColor('#8A94A6')
+          }.layoutWeight(1).padding({ top: 10, bottom: 10 }).borderRadius(12)
+          .backgroundColor('#FFFFFF').alignItems(HorizontalAlign.Center)
         }
         .width('100%')
       }

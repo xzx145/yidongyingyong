@@ -22,11 +22,11 @@
 
 | 总览 | 场景 | 规则 | 日志 |
 |---|---|---|---|
-| ![总览](docs/screenshots/01-home.png) | ![场景](docs/screenshots/02-scene.png) | ![规则](docs/screenshots/03-rule.png) | ![日志](docs/screenshots/04-log.png) |
+| ![总览](docs/screenshots/01-home.jpg) | ![场景](docs/screenshots/02-scene.jpg) | ![规则](docs/screenshots/03-rule.jpg) | ![日志](docs/screenshots/04-log.jpg) |
 
 | 设备详情 | 规则编辑 | 规则触发 | 数据恢复 |
 |---|---|---|---|
-| ![设备详情](docs/screenshots/05-device.png) | ![规则编辑](docs/screenshots/06-rule-edit.png) | ![规则触发](docs/screenshots/07-rule-fired.png) | ![数据恢复](docs/screenshots/08-restore.png) |
+| ![设备详情](docs/screenshots/05-device.jpg) | ![规则编辑](docs/screenshots/06-rule-edit.jpg) | ![规则触发](docs/screenshots/07-rule-fired.jpg) | ![数据恢复](docs/screenshots/08-restore.jpg) |
 
 **运行录屏**：[docs/demo.mp4](docs/demo.mp4)（也可见仓库 Release）
 

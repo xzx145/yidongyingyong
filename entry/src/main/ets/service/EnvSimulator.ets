@@ -41,19 +41,19 @@ export class EnvSimulator {
     }
 
     // CO₂：封闭房间持续上升，通风下降
-    let co2: number = env.co2 + 18 + (Math.random() - 0.5) * 10;
+    let co2: number = env.co2 + 45 + (Math.random() - 0.5) * 12;
     if (fan !== undefined) {
       co2 = co2 - 90;
     }
-    if (curtain !== undefined && !curtain.on) {
+    if (curtain !== undefined && curtain.on) {
       // 窗帘打开视为开窗通风
-      co2 = co2 - 60;
+      co2 = co2 - 80;
     }
 
     return new Env(
       EnvSimulator.clamp(temp, 14, 38),
       EnvSimulator.clamp(humi, 20, 90),
-      EnvSimulator.clamp(co2, 380, 3000),
+      EnvSimulator.clamp(co2, 460, 3000),
       hour
     );
   }
