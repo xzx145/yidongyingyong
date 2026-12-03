@@ -28,7 +28,7 @@
 |---|---|---|---|
 | ![设备详情](docs/screenshots/05-device.jpg) | ![规则编辑](docs/screenshots/06-rule-edit.jpg) | ![规则触发](docs/screenshots/07-rule-fired.jpg) | ![数据恢复](docs/screenshots/08-restore.jpg) |
 
-**运行录屏**：[docs/demo.mp4](docs/demo.mp4)（也可见仓库 Release）
+**运行录屏**：见 `docs/demo.mp4`（录制方式：模拟器启动应用 → 依次点击四个页签、进入设备详情、执行场景、新建规则、推进时间触发规则；约 60 秒）
 
 ## 🛠 开发环境
 
